@@ -4,6 +4,7 @@
 
 # Update
 **New file: SRPMaterialConverter.cs. Place it wherever you prefer. It works with Unity 7.0 and includes functions to convert materials either just within the current scene or throughout the entire project. Note a limitation: glass materials will need to be reconfigured. Please create a backup for safety.**
+
 A powerful tool for the Unity editor that automatically converts standard materials into materials compatible with **Universal Render Pipeline (URP)**. Fixes problems with purple textures and shaders in URP projects.
 
 <img width="393" height="765" alt="image" src="https://github.com/user-attachments/assets/8c6b45dd-ea6d-4773-bf0b-db8f22b12726" /> <!-- Replace with a real link to the GIF/screenshot -->
